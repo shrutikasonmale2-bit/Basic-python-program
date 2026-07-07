@@ -1,0 +1,8 @@
+print("simple calculator")
+a=float(input("enter first number:"))
+b=float(input("enter second number:"))
+op=input("operation (+,-,*,/):")
+if op=="+": print(a+b)
+elif op=="-": print(a-b)
+elif op=="*": print(a*b)
+elif op=="/": print(a/b if b!=0 else "cannot divide by zero")
